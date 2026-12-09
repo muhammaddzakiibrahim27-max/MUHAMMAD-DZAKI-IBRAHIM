@@ -1,0 +1,6 @@
+{
+  "name": "Landing Challenge: Belajar Gaya Pesawat",
+  "description": "Simulator pendaratan pesawat 2D, Lembar Kerja Siswa interaktif, dan panduan RPD IPAS kelas 5–6 untuk belajar gaya angkat, berat, dorong, dan hambatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
